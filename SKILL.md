@@ -1,5 +1,5 @@
 ---
-name: api-test-generater
+name: api-test-generator
 description: "Gather API specifications and generate TypeScript vitest test code in a 2-layer structure (api/cases). Use when creating API tests from recording.json, OpenAPI specs, or interview, generating test scaffolding, building runnable vitest test suites, writing TypeScript API tests, or converting API specifications to test code."
 user-invocable: true
 ---

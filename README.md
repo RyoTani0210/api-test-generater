@@ -1,4 +1,4 @@
-# api-test-generater
+# api-test-generator
 
 recording.json / OpenAPI仕様 / 対話ヒアリングから TypeScript vitest テストコードを生成するスキル。
 
@@ -44,7 +44,7 @@ API Object（tests/api/）       # エンドポイント詳細を隠蔽。変更
 ## 使い方
 
 ```
-/api-test-generater
+/api-test-generator
 ```
 
 ## 生成されるファイル
